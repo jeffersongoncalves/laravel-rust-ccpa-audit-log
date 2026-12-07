@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-audit-log?style=flat-square)](LICENSE.md)
+
 The CCPA expects businesses to protect personal information with reasonable security (§1798.100(e), §1798.150) and to keep records of consumer requests for 24 months (CCPA Regulations §7101). This crate keeps an audit trail of who viewed, changed, deleted or anonymized personal data for [Laravel for Rust](https://laravel.com/rust), over the fields declared on [laravel-rust-ccpa](https://github.com/jeffersongoncalves/laravel-rust-ccpa).
 
 - **Column names, never values:** the log doesn't copy the data it protects.
